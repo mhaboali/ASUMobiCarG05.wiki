@@ -1,6 +1,5 @@
-Welcome to the ASUMobiCarG05 wiki!
-                                              
-*  In The Name Of Allah
+                                             
+* In The Name Of Allah
 
 We Are a Team In faculty of engineering in Ain Shams university in Cairo,Egypt, we study Electrical Engineering on the second year.
 We intend to work on a Remote Controlled Toy Car To participate in a local competition in our college organized by computer and system department.
