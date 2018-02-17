@@ -1,0 +1,29 @@
+* In The Name Of Allah
+
+*Mainly We Have 4 Tracks:*
+
+** 1. Mechanical Track:
+*** Responsibilities:
+1. Design And Manufacturing Car Frame.
+2. Design And Validate Proper Steering Mechanism.
+3. Components Fixation.
+
+** 2. Electrical Track:
+*** Responsibilities:
+1. Motors Selection(Servo & DC).
+2. DC Motors Driver.
+3. Battery Sizing And Battery Selection.
+
+** 3. Signals Conditioning And Prototyping Track:
+*** Responsibilities:
+1. Sensors Selection.
+2. Prototyping Every Sensor By Arduino On The BreadBoard.
+3. Working On Solving The Missions Using Arduino And Sensors.
+4. Integrate The Whole Arduino Code.
+5. PCB Manufacturing.
+
+** 4. Embedded Software Track:
+*** Responsibilities:
+1. Micro controller Selection.
+2. Writing The Whole Code By Embedded C.
+3. Working On The Advanced Applications.
