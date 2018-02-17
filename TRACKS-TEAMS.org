@@ -1,0 +1,17 @@
+* * Mechanical  ======>      "Mostafa Amr"
+1. Mostafa Raouf.
+2. Mostafa Ezz.
+3. AbdElRahman Adel
+4. Mahmoud Ibrahim
+
+* * Electrical  =======>     "Mostafa AbdElraouf
+1. Mostafa Amr.
+2. Mahmoud Ibrahim
+
+* * Signals Conditioning & Prototyping =======>  "Mohand Waheed"
+1. Mostafa Ezz.
+2. Mohamed Awaad.
+3. Mohand Gamal.
+4. Mohand Mohamed
+
+* * Embedded   =========>    "Mohamed Hassan" 'll Try In This Track.
