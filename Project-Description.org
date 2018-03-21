@@ -62,7 +62,7 @@ Know that large battery, is heavy and may affect the speed, the maneuvering, and
 
 10 degrees for accurate tracking. 10 degrees for speed. 10 degrees for number of turns.
 
-* And There is A Advanced Applications:
+* And There Are An Advanced Applications:
 
 Use WiFi Shield to control car motion via wifi internet at closed areas.
 
